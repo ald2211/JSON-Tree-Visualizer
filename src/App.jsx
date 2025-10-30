@@ -8,7 +8,6 @@ function App() {
   const [error, setError] = useState("");
   const [searchPath, setSearchPath] = useState("");
   const { theme } = useContext(GlobalContext);
-  
 
   const handleReset = () => {
     setData(null);
@@ -92,7 +91,7 @@ function App() {
 
         {/* Right Side — JSON Visualization */}
         <div
-          className={`rounded-md h-full overflow-auto lg:col-span-2 transition-colors duration-300 border ${
+          className={`rounded-md overflow-auto lg:col-span-2 transition-colors duration-300 border min-h-[300px] sm:min-h-[400px] md:min-h-[500px]" : "min-h-[200px] ${
             theme === "dark" ? "border-gray-700" : "border-gray-300"
           }`}
         >
